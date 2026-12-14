@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --mahi-primary: #3E0A16;
+  --mahi-primary-light: #5A0F22;
+  --mahi-gold: #D4AF37;
+  --mahi-gold-bright: #F2C94C;
+  --mahi-accent: #B4235E;
+  --mahi-ivory: #FBF6EE;
+  --mahi-charcoal: #2A1A1A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: var(--mahi-ivory);
+    color: var(--mahi-charcoal);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.font-telugu {
+  font-family: 'Noto Sans Telugu', 'Poppins', sans-serif;
+}
+
+/* Marquee animation */
+@keyframes mahi-marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: mahi-marquee 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Gold shimmer sweep */
+@keyframes gold-shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(110deg, #D4AF37 20%, #FFF2B2 48%, #D4AF37 76%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shimmer 4s linear infinite;
+}
+
+/* Button shine effect */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+.btn-shine::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 240, 180, 0.35), transparent);
+  transition: left 0.65s ease;
+}
+.btn-shine:hover::after {
+  left: 130%;
+}
+
+/* Hide scrollbars for horizontal category strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .gold-shimmer-text {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

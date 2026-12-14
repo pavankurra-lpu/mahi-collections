@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" fill="none">
+  <defs>
+    <radialGradient id="maroonBg" cx="45%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#6B1429"/>
+      <stop offset="55%" stop-color="#4A0C1B"/>
+      <stop offset="100%" stop-color="#2E0610"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DC7E"/>
+      <stop offset="45%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#A67C1E"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE9A2"/>
+      <stop offset="100%" stop-color="#C99E2C"/>
+    </linearGradient>
+    <path id="topArc" d="M 68,200 A 132,132 0 0,1 332,200" />
+    <path id="bottomArc" d="M 58,205 A 142,142 0 0,0 342,205" />
+    <path id="subArc" d="M 88,205 A 112,112 0 0,0 312,205" />
+  </defs>
+
+  <!-- Outer transparent area; circular badge only -->
+  <circle cx="200" cy="200" r="192" fill="url(#maroonBg)"/>
+  <circle cx="200" cy="200" r="188" stroke="url(#goldGrad)" stroke-width="4"/>
+  <circle cx="200" cy="200" r="179" stroke="url(#goldGrad)" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <circle cx="200" cy="200" r="118" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.65"/>
+
+  <!-- Decorative Lotus / Paisley Dots -->
+  <circle cx="52" cy="200" r="3.5" fill="url(#goldGrad)"/>
+  <circle cx="348" cy="200" r="3.5" fill="url(#goldGrad)"/>
+
+  <!-- Top Curved Brand Name -->
+  <text font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" font-size="40" font-weight="700" letter-spacing="10" fill="url(#goldGrad)" text-anchor="middle">
+    <textPath href="#topArc" startOffset="50%">MAHI</textPath>
+  </text>
+
+  <!-- Stylized Gold "M" Crest Behind Silhouette -->
+  <path d="M 118 242 L 136 146 L 176 202 L 200 162 L 224 202 L 264 146 L 282 242"
+        stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.32"/>
+
+  <!-- Graceful Saree-Clad Woman Silhouette in Gold -->
+  <!-- Head & Bun -->
+  <circle cx="200" cy="128" r="12" fill="url(#goldSoft)"/>
+  <circle cx="211" cy="124" r="5.5" fill="url(#goldSoft)"/>
+  <!-- Bindi / Crown Accent -->
+  <circle cx="195" cy="125" r="1.5" fill="#4A0C1B"/>
+  <!-- Neck & Shoulders -->
+  <path d="M 195 139 Q 200 143 205 139 L 218 152 Q 200 156 182 152 Z" fill="url(#goldSoft)"/>
+  <!-- Torso & Saree Pallu Drape -->
+  <path d="M 182 152 C 174 168, 174 190, 186 206 L 166 266 C 185 274, 218 274, 236 266 L 216 204 C 224 186, 224 166, 218 152 Z"
+        fill="url(#goldGrad)"/>
+  <!-- Flowing Pallu Veil -->
+  <path d="M 218 152 C 242 162, 250 190, 238 228 C 231 248, 224 258, 216 264"
+        stroke="url(#goldSoft)" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Saree Pleats Detail -->
+  <path d="M 194 205 L 185 268 M 202 205 L 200 270 M 210 205 L 216 268"
+        stroke="#4A0C1B" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+  <!-- Waistband / Belt -->
+  <path d="M 184 196 Q 200 202 216 196" stroke="#4A0C1B" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Crisp Gold "M" Monogram Framing -->
+  <path d="M 132 254 L 146 176 L 175 218 M 225 218 L 254 176 L 268 254"
+        stroke="url(#goldGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bottom Curved Tagline & Address -->
+  <text font-family="'Poppins', 'Inter', sans-serif" font-size="13.5" font-weight="600" letter-spacing="2.2" fill="url(#goldSoft)" text-anchor="middle">
+    <textPath href="#subArc" startOffset="50%">SAREES AND DRESSES</textPath>
+  </text>
+  <text font-family="'Poppins', 'Inter', sans-serif" font-size="11.5" font-weight="500" letter-spacing="1.8" fill="url(#goldGrad)" text-anchor="middle">
+    <textPath href="#bottomArc" startOffset="50%">BRODIPET 5TH LINE • GUNTUR</textPath>
+  </text>
+</svg>
